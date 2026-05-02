@@ -1,0 +1,88 @@
+.shop-operations-page {
+	max-width: 1180px;
+	margin: 0 auto;
+	padding: 8px 0 32px;
+}
+
+.shop-hero {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 16px;
+	margin-bottom: 20px;
+	padding: 20px;
+	border: 1px solid var(--border-color);
+	border-radius: 12px;
+	background: var(--card-bg);
+}
+
+.shop-eyebrow {
+	margin-bottom: 6px;
+	color: var(--text-muted);
+	font-size: 12px;
+	font-weight: 600;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+}
+
+.shop-hero h2,
+.shop-card h3 {
+	margin: 0;
+}
+
+.shop-hero p,
+.shop-card p {
+	margin: 6px 0 0;
+	color: var(--text-muted);
+}
+
+.shop-grid {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 16px;
+}
+
+.shop-card {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+	padding: 18px;
+	border: 1px solid var(--border-color);
+	border-radius: 12px;
+	background: var(--card-bg);
+	box-shadow: var(--shadow-sm);
+}
+
+.shop-card-header {
+	min-height: 72px;
+}
+
+.shop-form {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.shop-field .form-group {
+	margin-bottom: 0;
+}
+
+.shop-card .btn-block {
+	margin-top: auto;
+}
+
+@media (max-width: 1100px) {
+	.shop-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.shop-card-header {
+		min-height: auto;
+	}
+}
+
+@media (max-width: 640px) {
+	.shop-hero {
+		flex-direction: column;
+	}
+}
